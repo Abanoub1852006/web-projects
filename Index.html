@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صفحة تعريف سائق نقل البلوكات</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    header {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 16px 45px rgba(15, 23, 42, 0.18);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      padding: 40px 20px;
+      align-items: center;
+    }
+
+    .hero-content {
+      order: 2;
+    }
+
+    .hero-image {
+      order: 1;
+      text-align: center;
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(56, 189, 248, 0.25);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      letter-spacing: 1px;
+      background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 860px;
+      margin: 0;
+      color: #cbd5e1;
+    }
+
+    .hero .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+      color: #0f172a;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3);
+    }
+
+    .hero .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(56, 189, 248, 0.4);
+    }
+
+    .profile-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      margin-top: -40px;
+    }
+
+    .profile-card h2 {
+      margin-top: 0;
+      font-size: 1.75rem;
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: #eef2ff;
+      border-radius: 16px;
+      padding: 22px;
+      border: 1px solid rgba(99, 102, 241, 0.18);
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: #334155;
+    }
+
+    .section {
+      margin-top: 40px;
+    }
+
+    .section h2 {
+      margin-bottom: 18px;
+      font-size: 1.9rem;
+      color: #0f172a;
+    }
+
+    .features {
+      display: grid;
+      gap: 18px;
+    }
+
+    .feature {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 12px 25px rgba(15, 23, 42, 0.05);
+    }
+
+    .feature h3 {
+      margin-top: 0;
+      font-size: 1.2rem;
+    }
+
+    .footer {
+      text-align: center;
+      margin: 40px 0 10px;
+      color: #475569;
+      font-size: 0.95rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="hero">
+        <div>
+          <p>مرحبا بك في صفحة تعريف سائق النقل المتخصص</p>
+          <h1>نقل البلوكات بأمان وسرعة إلى المواقع المختلفة</h1>
+          <p>أقدم خدمات نقل البلوكات والمواد الثقيلة إلى مواقع البناء والمشاريع الصناعية، مع الالتزام بالمواعيد والدقة في التسليم.</p>
+          <a href="#contact" id="contactBtn" class="button">تواصل الآن</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="profile-card">
+      <h2>ملف التعريف</h2>
+      <div class="profile-grid">
+        <div class="card">
+          <h3>الاسم</h3>
+          <p>سائق نقل بلوكات محترف</p>
+        </div>
+        <div class="card">
+          <h3>الخبرة</h3>
+          <p>اكثر من عشرين سنه خبره.</p>
+        </div>
+        <div class="card">
+          <h3>المهارات</h3>
+          <p>تحميل، تفريغ، تنظيم الشحنات، قيادة آمنة، الالتزام بالمواعيد.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>الخدمات المتوفرة</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>نقل بلوكات إلى مواقع البناء</h3>
+          <p>خدمة سريعة وموثوقة لنقل البلوكات من المخازن إلى مواقع العمل بجميع المحافظات.</p>
+        </div>
+        <div class="feature">
+          <h3>تسليم موثوق وآمن</h3>
+          <p>أستخدم معدات حديثة لتأمين البلوكات وضمان وصولها بحالة ممتازة.</p>
+        </div>
+        <div class="feature">
+          <h3>تخطيط وجدولة مرنة</h3>
+          <p>تنظيم الرحلات بناءً على مواعيدك واحتياجات المشروع بأفضل خطة ممكنة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>معلومات الاتصال</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>كيف تتواصل</h3>
+          <p>يمكنك التواصل للحصول على عرض سعر أو لاستعلام عن خدمات النقل والمواعيد.</p>
+          <p>الهاتف: 01001820692</p>
+          <p>واتساب: 01272777273</p>
+        </div>
+        <div class="feature">
+          <h3>الاستجابة السريعة</h3>
+          <p>أستجيب بسرعة للطلبات والتعديلات لضمان سير العمل دون تأخير.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      © 2026 صفحة التعريف بسائق النقل. جميع الحقوق محفوظة.
+    </div>
+  </div>
+    <script>
+      (function(){
+        // WhatsApp number in international format (Egypt): 01272777273 -> 201272777273
+        var waNumber = '201272777273';
+        var btn = document.getElementById('contactBtn');
+        btn.addEventListener('click', function(e){
+          e.preventDefault();
+          var text = encodeURIComponent('مرحباً، أرغب بالاستفسار عن خدمات نقل البلوكات.');
+          var url = 'https://wa.me/' + waNumber + '?text=' + text;
+          window.open(url, '_blank');
+        });
+      })();
+    </script>
+</body>
+</html>
